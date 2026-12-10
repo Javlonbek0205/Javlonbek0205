@@ -106,8 +106,8 @@ Public site and ad landings: Bitrix24 lead pipeline, Google Ads, GTM, Yandex Met
 ### 📊 GitHub activity
  
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Javlonbek0205&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Javlonbek0205&layout=compact&hide_border=true&theme=github_dark&langs_count=6" />
+  <img height="170" src="./profile-summary-card-output/github_dark/3-stats.svg" />
+  <img height="170" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=Javlonbek0205&theme=github-dark-blue&hide_border=true" />
 </div>
@@ -124,3 +124,4 @@ Public site and ad landings: Bitrix24 lead pipeline, Google Ads, GTM, Yandex Met
 <sub>Open to interesting projects and collaborations — <a href="mailto:javlonbekdeveloper7@gmail.com">say hi</a> ✉️</sub>
  
 </div>
+ 
