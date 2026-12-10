@@ -39,22 +39,6 @@
 
 <br />
 <hr />
-
-<h2 align="center">💫 Stats 💫</h2>
-<br />
-<div align="center">
-    <h3>🔼 Most Used Languages</h3>
-    <p>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Javlonbek0205&layout=compact&theme=tokyonight" alt="Top Languages" />
-    </p>
-    <br />
-    <h3>📊 GitHub Stats</h3>
-    <p>
-        <img src="https://github-readme-stats.vercel.app/api?username=Javlonbek0205&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-    </p>
-</div>
-<br/>
-<hr />
 <div align="center">
   <h2 align="center">My Development Roadmap</h2>
   <a href="https://roadmap.sh/card/wide/676d4ba170129741a855e95c?variant=dark" target = "_blank">
