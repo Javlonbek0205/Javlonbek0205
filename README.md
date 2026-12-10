@@ -18,7 +18,7 @@
     <a href="mailto:javlonbekdeveloper7@gmail.com">
         <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
     </a>
-    <a href="https://t.me/JavlonbekDeveloper1" target="_blank">
+    <a href="https://t.me/Javlonbek_Developer" target="_blank">
         <img src="https://img.shields.io/badge/Telegram-0088CC?style=for-the-badge&logo=telegram&logoColor=white" />
     </a>
     <a href="https://github.com/Javlonbek0205" target="_blank">
